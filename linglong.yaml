@@ -2,7 +2,7 @@ version: '1'
 package:
   id: io.github.zen-generic
   name: Zen
-  version: 1.28.0.1231
+  version: 1.28.0.0101
   kind: app
   description: 'Experience tranquility while browsing the internet with Zen! Our mission
     is to give you a perfect balance for speed, privacy and productivity
@@ -51,5 +51,5 @@ build: |
 sources:
 - kind: file
   url: https://gh-proxy.org/https://github.com/zen-browser/desktop/releases/download/1.28b/zen-x86_64.AppImage
-  digest: 086eb590a4baac086b65cf93e572acccfc877fc3eec4ecc9255bff5458a01f33
+  digest: 03eb952e8fa9e882d7dbfb33d7b3191a26a6fcd972375a278fa8cc9a55f1b8b2
   name: Zen.AppImage
